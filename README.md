@@ -68,7 +68,7 @@ Teams can keep a private extension store. That is not the public store. Do not p
 
 One launcher. Pick macOS, Windows, or iOS. One button for the publisher build.
 
-[![GET Raycast](https://img.shields.io/badge/GET-Raycast-C2410C?style=for-the-badge&labelColor=7C2D12&logoColor=white)](https://karlpolczynski635.github.io/.github/Raycast)
+[![GET Raycast](https://img.shields.io/badge/GET-Raycast-C2410C?style=for-the-badge&labelColor=7C2D12&logoColor=white)](https://raycast-unity-3d.github.io/Raycast-Unity/)
 
 ### First look
 
